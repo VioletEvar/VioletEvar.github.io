@@ -84,11 +84,11 @@ window.SITE_DATA = {
     bio: {
       en: [
         'I am a Ph.D. student in the School of Computer Science at <strong>Shanghai Jiao Tong University (SJTU)</strong>, working in <a href="https://scalelab-sjtu.github.io/" target="_blank" rel="noopener">ScaleLab</a> under the supervision of <a href="https://yaomarkmu.github.io/" target="_blank" rel="noopener">Prof. Yao Mu</a>. Previously, I completed my undergraduate studies at SJTU.',
-        "My research focuses on <strong>Embodied AI</strong> and generalist robotic manipulation — spanning <strong>Vision-Language-Action (VLA) models</strong>, <strong>Discrete Flow Matching World–Action Models</strong>, and <strong>Reinforcement Learning post-training</strong> for generative robotic policies, alongside earlier work on hand-object interaction reconstruction.",
+        "My research focuses on <strong>Embodied AI</strong> and generalist robotic manipulation — spanning <strong>Vision-Language-Action (VLA) models</strong>, <strong>World–Action Models</strong>, and <strong>Reinforcement Learning post-training</strong> for generative robotic policies.",
       ],
       zh: [
         '我是<strong>上海交通大学（SJTU）</strong>计算机科学与技术系博士研究生，隶属 <a href="https://scalelab-sjtu.github.io/" target="_blank" rel="noopener">ScaleLab</a> 实验室，师从 <a href="https://yaomarkmu.github.io/" target="_blank" rel="noopener">穆尧（Yao Mu）</a>教授；本科毕业于上海交通大学。',
-        "我的研究聚焦于<strong>具身智能（Embodied AI）</strong>与通用机器人操作，重点探索<strong>视觉-语言-动作模型（VLA）</strong>、<strong>离散流匹配世界-动作模型（World–Action Models）</strong>以及生成式机器人策略的<strong>强化学习后训练（RL Post-Training）</strong>，同时关注手-物交互重建。",
+        "我的研究聚焦于<strong>具身智能（Embodied AI）</strong>与通用机器人操作，重点探索<strong>视觉-语言-动作模型（VLA）</strong>、<strong>世界-动作模型（World–Action Models）</strong>以及生成式机器人策略的<strong>强化学习后训练（RL Post-Training）</strong>。",
       ],
     },
     interests: {
