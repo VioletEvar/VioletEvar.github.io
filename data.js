@@ -141,7 +141,7 @@ window.SITE_DATA = {
     },
     filters: {
       all: { en: "All", zh: "全部" },
-      cofirst: { en: "Co-first Author", zh: "共同一作" },
+      cofirst: { en: "First / Co-first", zh: "一作 / 共同一作" },
       rl: { en: "RL Post-Training", zh: "强化学习后训练" },
       generative: { en: "World & Parallel Gen", zh: "世界模型与并行生成" },
       architecture: { en: "VLA Architecture", zh: "VLA 架构设计" },
@@ -176,8 +176,8 @@ window.SITE_DATA = {
       tag: { en: "Preprint", zh: "新论文" },
       accent: true,
       text: {
-        en: 'Released <a href="#pub-dfm-wam"><strong>DFM-WAM</strong></a> (co-first author): a compact 2.3B Discrete Flow Matching World–Action Model bridging pretraining to online PPO post-training.',
-        zh: '发布共同一作论文 <a href="#pub-dfm-wam"><strong>DFM-WAM</strong></a>：轻量级 2.3B 离散流匹配世界-动作模型，贯通预训练与在线 PPO 强化学习后训练。',
+        en: 'Released <a href="#pub-dfm-wam"><strong>DFM-WAM</strong></a> (first author): a compact 2.3B Discrete Flow Matching World–Action Model bridging pretraining to online PPO post-training.',
+        zh: '发布第一作者论文 <a href="#pub-dfm-wam"><strong>DFM-WAM</strong></a>：轻量级 2.3B 离散流匹配世界-动作模型，贯通预训练与在线 PPO 强化学习后训练。',
       },
     },
     {
@@ -303,8 +303,8 @@ window.SITE_DATA = {
       },
       categories: ["generative", "rl"],
       badges: {
-        en: ["Co-first Author", "2.3B Compact WAM", "Online PPO"],
-        zh: ["共同一作", "2.3B 轻量 WAM", "在线 PPO"],
+        en: ["First Author", "2.3B Compact WAM", "Online PPO"],
+        zh: ["第一作者", "2.3B 轻量 WAM", "在线 PPO"],
       },
       tldr: {
         en: "Pairs a 1.7B Discrete Flow Matching video expert with a 0.6B action expert under joint cross-entropy pretraining, and unlocks exact path-level PPO post-training via transition-kernel cancellation.",
