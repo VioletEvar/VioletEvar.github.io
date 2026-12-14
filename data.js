@@ -36,7 +36,7 @@ window.SITE_DATA = {
     advisor: {
       name: {
         en: "Prof. Yao Mu",
-        zh: "穆尧 教授",
+        zh: "穆尧老师",
       },
       url: "https://yaomarkmu.github.io/",
     },
@@ -87,7 +87,7 @@ window.SITE_DATA = {
         "My research focuses on <strong>Embodied AI</strong> and generalist robotic manipulation — spanning <strong>Vision-Language-Action (VLA) models</strong>, <strong>World–Action Models</strong>, and <strong>Reinforcement Learning post-training</strong> for generative robotic policies.",
       ],
       zh: [
-        '我是<strong>上海交通大学（SJTU）</strong>计算机科学与技术系博士研究生，隶属 <a href="https://scalelab-sjtu.github.io/" target="_blank" rel="noopener">ScaleLab</a> 实验室，师从 <a href="https://yaomarkmu.github.io/" target="_blank" rel="noopener">穆尧（Yao Mu）</a>教授；本科毕业于上海交通大学。',
+        '我是<strong>上海交通大学（SJTU）</strong>计算机科学与技术系博士研究生，隶属 <a href="https://scalelab-sjtu.github.io/" target="_blank" rel="noopener">ScaleLab</a> 实验室，师从 <a href="https://yaomarkmu.github.io/" target="_blank" rel="noopener">穆尧（Yao Mu）</a>老师；本科毕业于上海交通大学。',
         "我的研究聚焦于<strong>具身智能（Embodied AI）</strong>与通用机器人操作，重点探索<strong>视觉-语言-动作模型（VLA）</strong>、<strong>世界-动作模型（World–Action Models）</strong>以及生成式机器人策略的<strong>强化学习后训练（RL Post-Training）</strong>。",
       ],
     },
@@ -186,7 +186,7 @@ window.SITE_DATA = {
       accent: false,
       text: {
         en: "Started my Ph.D. journey in Computer Science at Shanghai Jiao Tong University (ScaleLab, advised by Prof. Yao Mu).",
-        zh: "正式在上海交通大学计算机科学与技术系 ScaleLab 实验室攻读博士学位（导师：穆尧教授）。",
+        zh: "正式在上海交通大学计算机科学与技术系 ScaleLab 实验室攻读博士学位（导师：穆尧老师）。",
       },
     },
     {
@@ -664,7 +664,7 @@ window.SITE_DATA = {
       },
       detail: {
         en: 'School of Computer Science · <a href="https://scalelab-sjtu.github.io/" target="_blank" rel="noopener">ScaleLab</a> · Advised by <a href="https://yaomarkmu.github.io/" target="_blank" rel="noopener">Prof. Yao Mu</a>',
-        zh: '计算机科学与技术系 · <a href="https://scalelab-sjtu.github.io/" target="_blank" rel="noopener">ScaleLab 实验室</a> · 导师：<a href="https://yaomarkmu.github.io/" target="_blank" rel="noopener">穆尧教授</a>',
+        zh: '计算机科学与技术系 · <a href="https://scalelab-sjtu.github.io/" target="_blank" rel="noopener">ScaleLab 实验室</a> · 导师：<a href="https://yaomarkmu.github.io/" target="_blank" rel="noopener">穆尧老师</a>',
       },
     },
     {
