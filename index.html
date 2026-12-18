@@ -6,11 +6,11 @@
   <title>Yitian Liu · Shanghai Jiao Tong University (SJTU) | Embodied AI &amp; VLA</title>
   <meta
     name="description"
-    content="Yitian Liu — Ph.D. Student in Computer Science at Shanghai Jiao Tong University (SJTU, ScaleLab, advised by Prof. Yao Mu). Research in Embodied AI, Vision-Language-Action (VLA) models, World–Action Models, and RL post-training (DFM-WAM, dVLA-RL, Q-VGM, MM-ACT, HiVLA, AdaMoE-VLA)."
+    content="Yitian Liu — Ph.D. Student in Computer Science at Shanghai Jiao Tong University (SJTU, ScaleLab, advised by Prof. Yao Mu). Research in Embodied AI, Vision-Language-Action (VLA) models, World–Action Models, and RL post-training (dVLA-RL ICLR 2027, HMH, DSAL, DFM-WAM, Q-VGM, MM-ACT CVPR 2026, HiVLA, AdaMoE-VLA)."
   />
   <meta
     name="keywords"
-    content="Yitian Liu, Shanghai Jiao Tong University, SJTU, ScaleLab, Yao Mu, Embodied AI, Vision-Language-Action, VLA, World-Action Models, Reinforcement Learning, Robotic Manipulation, DFM-WAM, MM-ACT, CVPR 2026, dVLA-RL, Q-VGM, HiVLA, AdaMoE-VLA"
+    content="Yitian Liu, Shanghai Jiao Tong University, SJTU, ScaleLab, Yao Mu, Embodied AI, Vision-Language-Action, VLA, World-Action Models, Reinforcement Learning, Humanoid Loco-Manipulation, dVLA-RL, ICLR 2027, HMH, DSAL, DFM-WAM, MM-ACT, CVPR 2026, Q-VGM, HiVLA, AdaMoE-VLA"
   />
   <meta name="author" content="Yitian Liu" />
   <meta name="robots" content="index, follow" />
@@ -58,7 +58,7 @@
           "@id": "https://violetevar.github.io/#webpage",
           "url": "https://violetevar.github.io/",
           "name": "Yitian Liu · Shanghai Jiao Tong University",
-          "dateModified": "2026-12-04",
+          "dateModified": "2026-12-18",
           "inLanguage": ["en", "zh-CN"],
           "mainEntity": {
             "@id": "https://violetevar.github.io/#person"
@@ -97,7 +97,8 @@
             "World-Action Models",
             "Reinforcement Learning",
             "Robotic Manipulation",
-            "Discrete Flow Matching"
+            "Discrete Flow Matching",
+            "Humanoid Loco-Manipulation"
           ],
           "sameAs": [
             "https://scholar.google.com/citations?user=8XyVikEAAAAJ",
@@ -108,6 +109,32 @@
         },
         {
           "@type": "ScholarlyArticle",
+          "name": "dVLA-RL: Reinforcement Learning over Denoising Trajectories for Discrete Diffusion Vision-Language-Action Models",
+          "url": "https://arxiv.org/abs/2606.23623",
+          "datePublished": "2027",
+          "isPartOf": {
+            "@type": "PublicationEvent",
+            "name": "International Conference on Learning Representations (ICLR 2027)"
+          },
+          "author": { "@id": "https://violetevar.github.io/#person" }
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "name": "Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos",
+          "url": "https://arxiv.org/abs/2612.23185",
+          "sameAs": "https://swjthedad.github.io/hmh/",
+          "datePublished": "2026-12",
+          "author": { "@id": "https://violetevar.github.io/#person" }
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "name": "Dynamics-Supervised Continuous Action Learning",
+          "url": "https://arxiv.org/abs/2612.14443",
+          "datePublished": "2026-12",
+          "author": { "@id": "https://violetevar.github.io/#person" }
+        },
+        {
+          "@type": "ScholarlyArticle",
           "name": "DFM-WAM: Discrete Flow Matching World–Action Models from Pretraining to Post-Training",
           "url": "https://arxiv.org/abs/2611.39651",
           "datePublished": "2026-11",
@@ -115,15 +142,9 @@
         },
         {
           "@type": "ScholarlyArticle",
-          "name": "dVLA-RL: Reinforcement Learning over Denoising Trajectories for Discrete Diffusion Vision-Language-Action Models",
-          "url": "https://arxiv.org/abs/2606.23623",
-          "datePublished": "2026-06",
-          "author": { "@id": "https://violetevar.github.io/#person" }
-        },
-        {
-          "@type": "ScholarlyArticle",
           "name": "Q-VGM: Q-Guided Value-Gradient Matching for Offline-to-Online RL of Flow-Matching VLA Policies",
           "url": "https://arxiv.org/abs/2606.08015",
+          "sameAs": "https://wzzzzq.github.io/qvgm-site/",
           "datePublished": "2026-06",
           "author": { "@id": "https://violetevar.github.io/#person" }
         },
@@ -300,16 +321,28 @@
         </div>
 
         <div class="pub-list" id="pub-list">
+          <article class="pub-card" id="pub-dvla-rl">
+            <div class="pub-body">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2606.23623" target="_blank" rel="noopener">dVLA-RL: Reinforcement Learning over Denoising Trajectories for Discrete Diffusion Vision-Language-Action Models</a></h3>
+              <p class="pub-authors">Yuhao Wu*, Yitian Liu*, Weijie Shen*, Mishuo Han*, Wenjie Xu*, Haotian Liang*, et al. · ICLR 2027</p>
+            </div>
+          </article>
+          <article class="pub-card" id="pub-hmh">
+            <div class="pub-body">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2612.23185" target="_blank" rel="noopener">Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos</a></h3>
+              <p class="pub-authors">Weijie Shen*, Yitian Liu*, Zhixuan Liang, Yiming Meng, Yusen Qin, Yichao Yan, XiaoKang Yang, Feng Yang, Lei Xu, Xinping Guan, Yao Mu · arXiv:2612.23185 (Dec 2026)</p>
+            </div>
+          </article>
+          <article class="pub-card" id="pub-dsal">
+            <div class="pub-body">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2612.14443" target="_blank" rel="noopener">Dynamics-Supervised Continuous Action Learning</a></h3>
+              <p class="pub-authors">Qishen Wang, Jisong Cai, Yitian Liu, Zanxin Chen, Hengtao Li, Pengxiang Ding, Dahua Lin, Weinan Zhang, Feng Zhao, Yao Mu · arXiv:2612.14443 (Dec 2026)</p>
+            </div>
+          </article>
           <article class="pub-card" id="pub-dfm-wam">
             <div class="pub-body">
               <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.39651" target="_blank" rel="noopener">DFM-WAM: Discrete Flow Matching World–Action Models from Pretraining to Post-Training</a></h3>
               <p class="pub-authors">Yitian Liu*, Yuhao Wu*, Weijie Shen*, et al. · arXiv:2611.39651 (Nov 2026)</p>
-            </div>
-          </article>
-          <article class="pub-card" id="pub-dvla-rl">
-            <div class="pub-body">
-              <h3 class="pub-title"><a href="https://arxiv.org/abs/2606.23623" target="_blank" rel="noopener">dVLA-RL: Reinforcement Learning over Denoising Trajectories for Discrete Diffusion Vision-Language-Action Models</a></h3>
-              <p class="pub-authors">Yuhao Wu*, Yitian Liu*, Weijie Shen*, Mishuo Han*, Wenjie Xu*, Haotian Liang*, et al. · arXiv:2606.23623 (Jun 2026)</p>
             </div>
           </article>
           <article class="pub-card" id="pub-qvgm">

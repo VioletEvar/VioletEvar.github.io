@@ -304,7 +304,10 @@
       .map((pub) => {
         const primaryUrl = pub.links[0]?.url || "#";
         const isExpanded = state.expandedPubs.has(pub.id);
-        const venueLabel = `${pub.venue.short} · ${pub.venue.date}`;
+        const venueLabel =
+          pub.venue.isConference && !pub.venue.date.includes(" ")
+            ? pub.venue.short
+            : `${pub.venue.short} · ${pub.venue.date}`;
 
         const badgesHtml = t(pub.badges)
           .map((badge) => {
